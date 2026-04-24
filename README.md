@@ -1,7 +1,7 @@
 # CG-FinalProject-BoshreAjeneh
 The idea of them game :
 A gun shoots at random targets ,scoring one point for each hit ,there's a time limit to hit a target
-befroe it disappears and another appears , resulting in a missed score .
+before it disappears and another appears , resulting in a missed score .
 The number of targets increases after a certain number of point are earned ; more points mean more targets .
 The player loses if he miss five or more targets .
 
